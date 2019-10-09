@@ -1,5 +1,3 @@
-Technological stack:
-
 * Spring Boot.
 * Java 8.
 * Spring Data.
